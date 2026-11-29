@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="task.js" defer></script>
+    <title>Manage Tasks!</title>
+</head>
+<body>
+
+    <section id = "header">
+        <h1>Manage Tasks!</h1>
+        <p>Add your tasks below and delete them when you are finished</p>
+    </section>
+
+ <div class="container">
+
+        <!-- The form -->
+        <form id="task-form">
+            <h2>New Task</h2>
+
+            <div class="task-name">
+                <label>
+                    Task Name
+                    <input type="text" id="name" placeholder="e.g. Finish homework" required>
+                </label>
+            </div>
+
+            <div class="category">
+                <label>
+                    Category
+                    <input type="text" id="category" placeholder="e.g. School" required>
+                </label>
+            </div>
+
+            <div class="date">
+                <label>
+                    Deadline
+                    <input type="date" id="deadline" required>
+                </label>
+            </div>
+
+            <div class="status">
+                <label>
+                    Status
+                    <select id="status">
+                        <option>Not Started</option>
+                        <option>In Progress</option>
+                        <option>Completed</option>
+                    </select>
+                </label>
+            </div>
+
+            <button type="submit">Add Task</button>
+        </form>
+
+        <!-- The list -->
+        <div class="tasks">
+            <h2>My Tasks</h2>
+            <ul id="task-list"></ul>
+        </div>
+
+    </div>
+
+
+</body>
+</html>
